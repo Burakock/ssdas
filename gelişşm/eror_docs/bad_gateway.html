@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>502 - Ağ Geçidi Hatası | ALATRON</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="https://www.alatron.com.tr/icon/favicon.ico">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0a1628;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            font-family: 'Inter', sans-serif;
+        }
+        .error-container {
+            text-align: center;
+            color: white;
+            padding: 40px 24px;
+            max-width: 600px;
+            width: 100%;
+        }
+        .error-icon {
+            font-size: 3rem;
+            color: #2d8bcc;
+            margin-bottom: 24px;
+            opacity: 0.7;
+        }
+        .error-code {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(6rem, 20vw, 10rem);
+            font-weight: 900;
+            color: #2d8bcc;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        .error-title {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .error-text {
+            color: rgba(255,255,255,0.65);
+            margin-bottom: 40px;
+            line-height: 1.7;
+        }
+        .error-links {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-home {
+            background: linear-gradient(135deg, #d97706, #b45309);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+        .btn-home:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(217,119,6,0.4);
+        }
+        .btn-contact {
+            background: transparent;
+            border: 2px solid rgba(45,139,204,0.5);
+            color: #4aa8e8;
+            padding: 14px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+        .btn-contact:hover {
+            border-color: #2d8bcc;
+            background: rgba(45,139,204,0.1);
+        }
+        @media (max-width: 480px) {
+            .error-links { flex-direction: column; align-items: center; }
+        }
+    </style>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-29QLMHWL1W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-29QLMHWL1W');
+    </script>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-icon"><i class="fas fa-wifi"></i></div>
+        <div class="error-code">502</div>
+        <div class="error-title">Ağ Geçidi Hatası</div>
+        <p class="error-text">Sunucu şu an geçici bir sorun yaşıyor.<br>Birkaç dakika sonra tekrar deneyin.</p>
+        <div class="error-links">
+            <a href="https://www.alatron.com.tr/" class="btn-home">
+                <i class="fas fa-home"></i> Ana Sayfaya Dön
+            </a>
+            <a href="https://www.alatron.com.tr/iletisim.html" class="btn-contact">
+                <i class="fas fa-phone-alt"></i> İletişim
+            </a>
+        </div>
+    </div>
+</body>
+</html>

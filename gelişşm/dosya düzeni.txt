@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="ALATRON Web Sitesi" root="alatron/">
+
+  <!-- ANA SAYFALAR -->
+  <file path="index.html" desc="Ana sayfa" />
+  <file path="hizmetler.html" desc="Hizmetler sayfası" />
+  <file path="projeler.html" desc="Projeler listesi" />
+  <file path="urunler.html" desc="Ürünler listesi" />
+  <file path="iletisim.html" desc="İletişim sayfası" />
+  <file path="hakkimizda.html" desc="Hakkımızda sayfası (EKSİK - eklenmeli)" />
+  <file path="kvkk.html" desc="KVKK Aydınlatma Metni" />
+  <file path="gizlilik.html" desc="Gizlilik Politikası (EKSİK - eklenmeli)" />
+  <file path="404.html" desc="Hata sayfası" />
+
+  <!-- PROJE DETAY SAYFALARI -->
+  <directory path="proje-detay/">
+    <file path="elektrik-kule.html" desc="500 kV Elektrik Kule Kurulumu" />
+    <file path="ticari-bina.html" desc="15 Katlı Ticari Bina İnşaatı" />
+    <file path="endustriyel-tesis.html" desc="Endüstriyel Tesis Kurulumu" />
+    <file path="maden-sahasi.html" desc="Maden Sahası İşletmesi" />
+    <file path="elektrik-dagitim.html" desc="Elektrik Dağıtım Ağı Kurulumu" />
+    <file path="karma-tesis.html" desc="Bütünleşik Tesis Projesi" />
+  </directory>
+
+  <!-- ÜRÜN DETAY SAYFALARI -->
+  <directory path="urun-detay/">
+    <file path="transformator.html" desc="Dağıtım Transformatörleri" />
+    <file path="rmu.html" desc="Orta Gerilim RMU" />
+    <file path="enerji-panolari.html" desc="Enerji Dağıtım Panoları" />
+    <file path="yuksek-gerilim-kablo.html" desc="Yüksek Gerilim Kabloları" />
+  </directory>
+
+  <!-- CSS -->
+  <directory path="css/">
+    <file path="style.css" desc="Ana stil dosyası" />
+    <file path="responsive.css" desc="Responsive (mobil/tablet) stiller" />
+  </directory>
+
+  <!-- JAVASCRIPT -->
+  <directory path="js/">
+    <file path="main.js" desc="Ana JavaScript dosyası" />
+  </directory>
+
+  <!-- GÖRSELLER -->
+  <directory path="images/">
+    <file path="logo.png" desc="Site logosu - büyük, renkli" />
+    <file path="onizleme.jpg" desc="OG/Twitter paylaşım görseli (1200x630)" />
+    <file path="hero-bg.jpg" desc="Hero arka plan - masaüstü" />
+    <file path="hero-tablet.jpg" desc="Hero arka plan - tablet (EKSİK)" />
+    <file path="hero-mobile.jpg" desc="Hero arka plan - mobil (EKSİK)" />
+    <file path="placeholder.jpg" desc="Yönetici fotoğrafı yokken gösterilecek" />
+    <file path="elektrik1.jpg" desc="Elektrik projesi görseli 1" />
+    <file path="elektrik2.jpg" desc="Elektrik projesi görseli 2" />
+    <file path="insaat1.jpg" desc="İnşaat projesi görseli 1" />
+    <file path="insaat2.jpg" desc="İnşaat projesi görseli 2" />
+    <file path="taahut1.jpg" desc="Taahhüt projesi görseli 1" />
+    <file path="taahut2.jpg" desc="Taahhüt projesi görseli 2" />
+    <file path="madencilik1.jpg" desc="Madencilik projesi görseli 1" />
+    <file path="madencilik2.jpg" desc="Madencilik projesi görseli 2" />
+
+    <!-- Yönetim Kurulu Fotoğrafları -->
+    <directory path="management/">
+      <file path="gokhan-ocak.jpg" desc="Gökhan Ocak fotoğrafı" />
+      <file path="bilgesu-ocak.jpg" desc="Bilgesu Ocak fotoğrafı" />
+      <file path="sena-ocak.jpg" desc="Sena Ocak fotoğrafı" />
+      <file path="berke-ocak.jpg" desc="Bekir Berke Ocak fotoğrafı" />
+    </directory>
+
+    <!-- Referans Logoları -->
+    <directory path="reference/">
+      <file path="logo1.png" desc="Referans firma logosu 1 (gerçek logo eklenmeli)" />
+      <file path="logo2.png" desc="Referans firma logosu 2 (gerçek logo eklenmeli)" />
+      <file path="logo3.png" desc="Referans firma logosu 3 (gerçek logo eklenmeli)" />
+      <file path="logo4.png" desc="Referans firma logosu 4 (gerçek logo eklenmeli)" />
+      <file path="logo5.png" desc="Referans firma logosu 5 (gerçek logo eklenmeli)" />
+      <file path="logo6.png" desc="Referans firma logosu 6 (gerçek logo eklenmeli)" />
+    </directory>
+  </directory>
+
+  <!-- FAVİCON VE PWA İKONLARI -->
+  <directory path="icon/">
+    <file path="favicon.ico" desc="Tarayıcı sekmesi ikonu" />
+    <file path="favicon-16x16.png" desc="16x16 favicon" />
+    <file path="favicon-32x32.png" desc="32x32 favicon" />
+    <file path="apple-touch-icon.png" desc="iOS ana ekran ikonu (180x180)" />
+    <file path="android-chrome-192x192.png" desc="Android ikonu küçük (192x192)" />
+    <file path="android-chrome-512x512.png" desc="Android ikonu büyük (512x512)" />
+    <file path="site.webmanifest" desc="PWA manifest dosyası" />
+  </directory>
+
+  <!-- HATA SAYFALARI (web.config için gerekli) -->
+  <directory path="error_docs/">
+    <file path="bad_request.html" desc="400 hatası (EKSİK)" />
+    <file path="unauthorized.html" desc="401 hatası (EKSİK)" />
+    <file path="forbidden.html" desc="403 hatası (EKSİK)" />
+    <file path="method_not_allowed.html" desc="405 hatası (EKSİK)" />
+    <file path="internal_server_error.html" desc="500 hatası (EKSİK)" />
+    <file path="bad_gateway.html" desc="502 hatası (EKSİK)" />
+    <file path="maintenance.html" desc="503 bakım sayfası (EKSİK)" />
+  </directory>
+
+  <!-- SUNUCU VE SEO DOSYALARI -->
+  <file path="sitemap.xml" desc="Arama motoru site haritası" />
+  <file path="robots.txt" desc="Arama motoru yönergeleri" />
+  <file path="web.config" desc="IIS sunucu yapılandırması" />
+  <file path="site.webmanifest" desc="PWA manifest (icon/ altındakiyle aynı, birini silin)" />
+  <file path="manifest.json" desc="PWA manifest yedek (site.webmanifest varsa bu gereksiz)" />
+  <file path="google6979cd02ece6f04a.html" desc="Google Search Console doğrulama" />
+
+</project>
